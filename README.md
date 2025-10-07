@@ -9,7 +9,8 @@ To test the authentication flow, use the [eid-dca-verifier](https://github.com/a
 - Chrome 128 or later
 - Enable the flag at chrome://flags#web-identity-digital-credentials
 
-Read more about the [Digital Credentials API origin trial](https://developer.chrome.com/blog/digital-credentials-api-origin-trial)
+> [!TIP]
+> Read more about the [Digital Credentials API origin trial](https://developer.chrome.com/blog/digital-credentials-api-origin-trial)
 
 ## Credential generation flow
 
