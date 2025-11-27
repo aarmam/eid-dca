@@ -13,7 +13,7 @@ nimbusJoseJwt = "10.3.1"
 composeBom = "2025.01.01"
 activityCompose = "1.10.0"
 hiltNavigationCompose = "1.2.0"
-registry-digital-credentials = "1.0.0-SNAPSHOT"
+registry-digital-credentials = "1.0.0-alpha03"
 play-services-identity-credentials = "16.0.0-alpha08"
 dagger = "2.56.2"
 ksp = "2.2.0-2.0.2"
@@ -22,12 +22,15 @@ cose-java = "1.1.1-WALT-SNAPSHOT"
 sha2 = "0.6.1"
 bouncy-castle = "2.73.7"
 datastore-preferences = "1.1.1"
+androidx-credentials = "1.6.0-SNAPSHOT"
 
 [libraries]
 cbor = { module = "com.upokecenter:cbor", version.ref = "cbor" }
 kotlinx-datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version.ref = "kotlinx-datetime" }
 androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
 androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
+androidx-credentials-play = { module = "androidx.credentials:credentials-play-services-auth", version.ref = "androidx-credentials" }
+androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore-preferences" }
 androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", version.ref = "espressoCore" }
 androidx-junit = { module = "androidx.test.ext:junit", version.ref = "junitVersion" }
 bouncy-castle = { group = "org.bouncycastle", name = "bcpkix-lts8on", version.ref = "bouncy-castle" }
@@ -35,8 +38,9 @@ junit = { module = "junit:junit", version.ref = "junit" }
 material = { module = "com.google.android.material:material", version.ref = "material" }
 google-dagger-hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref = "dagger" }
 google-dagger-hilt-android-compile = { group = "com.google.dagger", name = "hilt-android-compiler", version.ref = "dagger" }
-androidx-credentials = { module = "androidx.credentials:credentials" }
+androidx-credentials = { module = "androidx.credentials:credentials", version.ref = "androidx-credentials" }
 androidx-registry-digitalcredentials-mdoc = { module = "androidx.credentials.registry:registry-digitalcredentials-mdoc", version.ref = "registry-digital-credentials" }
+androidx-registry-digitalcredentials-openid = { module = "androidx.credentials.registry:registry-digitalcredentials-openid", version.ref = "registry-digital-credentials" }
 androidx-registry-provider = { module = "androidx.credentials.registry:registry-provider", version.ref = "registry-digital-credentials" }
 androidx-registry-provider-play-services = { module = "androidx.credentials.registry:registry-provider-play-services", version.ref = "registry-digital-credentials" }
 nimbus-jose-jwt = { module = "com.nimbusds:nimbus-jose-jwt", version.ref = "nimbusJoseJwt" }
@@ -44,7 +48,6 @@ play-services-identity-credentials = {module = "com.google.android.gms:play-serv
 waltid-mdoc-credentials = { module = "id.walt.mdoc-credentials:waltid-mdoc-credentials", version.ref = "waltid-mdoc-credentials" }
 cose-java = { module = "org.cose:cose-java", version.ref = "cose-java" }
 sha2 = { module = "org.kotlincrypto.hash:sha2", version.ref = "sha2" }
-androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore-preferences" }
 
 # Compose dependencies
 androidx-compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
